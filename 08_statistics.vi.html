@@ -43,7 +43,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <title>Chương 08 Thống kê cơ bản — trung bình, phương sai, tứ phân vị | Sổ tay Toán — Nền tảng toán học cho trí tuệ nhân tạo</title>
 <meta name="description" content="Chương 08 của Sổ tay Toán. Giới thiệu thống kê, thống kê mô tả và suy diễn, trung bình–trung vị–mốt, khoảng biến thiên–phương sai–độ lệch chuẩn, tứ phân vị và IQR–biểu đồ hộp, ảnh hưởng của giá trị ngoại lai, trực quan hóa và ứng dụng ML. Chú X2 sẽ hướng dẫn như một công cụ tóm tắt bộ số liệu.">
 <meta property="og:type" content="article"><meta property="og:title" content="Chương 08 Thống kê cơ bản — trung bình, phương sai, tứ phân vị | Sổ tay Toán — Nền tảng toán học cho trí tuệ nhân tạo"><meta property="og:description" content="Chương 08 của Sổ tay Toán. Giới thiệu thống kê, thống kê mô tả và suy diễn, trung bình–trung vị–mốt, khoảng biến thiên–phương sai–độ lệch chuẩn, tứ phân vị và IQR–biểu đồ hộp, ảnh hưởng của giá trị ngoại lai, trực quan hóa và ứng dụng ML. Chú X2 sẽ hướng dẫn như một công cụ tóm tắt bộ số liệu.">
-<meta property="og:image" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/img/og/ch08.png"><meta property="og:url" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/08_statistics.html"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/img/og/ch08.png"><meta property="og:url" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/08_statistics.vi.html"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -409,6 +409,7 @@ pre.out{background:#0f1720;color:#d8e6f0}
 <!-- /lab-kg:head -->
 
 
+
 <link rel="alternate" hreflang="ko" href="08_statistics.html"><link rel="alternate" hreflang="en" href="08_statistics.en.html"><link rel="alternate" hreflang="zh-CN" href="08_statistics.zh.html"><link rel="alternate" hreflang="ja" href="08_statistics.ja.html"><link rel="alternate" hreflang="uz" href="08_statistics.uz.html"><link rel="alternate" hreflang="ru" href="08_statistics.ru.html"><link rel="alternate" hreflang="vi" href="08_statistics.vi.html"><link rel="alternate" hreflang="x-default" href="08_statistics.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
@@ -547,7 +548,7 @@ numpy.percentile 25, 50, 75 = [3. 6. 9.] (cách tính khác nên giá trị có 
 Ngoại lai: [100] / Khoảng bình thường 0.5 ~ 4.5
 Chiều cao z: [-1.41 -0.71  0.    0.71  1.41] / Trung bình 0.0 Độ lệch chuẩn 1.0
 Cân nặng z: [-1.43 -0.55 -0.22  0.77  1.43] / Trung bình 0.0 Độ lệch chuẩn 1.0</pre><p class="muted" style="font-size:13px">Cửa sổ đồ thị sẽ hiện ngay trên màn hình Colab. Với đoạn code có thí nghiệm ngẫu nhiên, seed đã được cố định để ra cùng một con số.</p></details></div>
-<div class="labbox"><div class="labh"><span class="lno">③</span> Bài tập so sánh — đối chiếu code AI với code phòng thí nghiệm</div><ol><li>Hãy kiểm tra: nếu ddof=0 thì phương sai là 8, còn ddof=1 thì là 10. Mã AI của bạn đã dùng cách nào làm mặc định?</li><li>Nếu Q1·Q3 tính bằng numpy.percentile khác với 2 và 10 của dữ liệu gốc, hãy kiểm tra xem có phải do khác biệt cách tính không.</li><li>이상치 함수가 [1, 2, 2, 3, 100]에서 100만 골라내는지 시험해 보세요.</li></ol></div>
+<div class="labbox"><div class="labh"><span class="lno">③</span> Bài tập so sánh — đối chiếu code AI với code phòng thí nghiệm</div><ol><li>Hãy kiểm tra: nếu ddof=0 thì phương sai là 8, còn ddof=1 thì là 10. Mã AI của bạn đã dùng cách nào làm mặc định?</li><li>Nếu Q1·Q3 tính bằng numpy.percentile khác với 2 và 10 của dữ liệu gốc, hãy kiểm tra xem có phải do khác biệt cách tính không.</li><li>Hãy thử xem hàm phát hiện ngoại lai có chọn đúng 100 từ [1, 2, 2, 3, 100] hay không.</li></ol></div>
 </div></section>
 <section class="sec" id="sum" aria-labelledby="h-sum"><div class="wrap">
 <h2 id="h-sum">Tổng kết — trung tâm và độ phân tán luôn đi cặp</h2>

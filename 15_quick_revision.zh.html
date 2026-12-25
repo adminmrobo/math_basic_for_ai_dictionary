@@ -43,7 +43,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <title>第 15 章 总复习 — 公式图鉴与实战示例 | 数学图鉴 — 人工智能的数学基础</title>
 <meta name="description" content="数学图鉴第 15 章。汇总线性代数、概率、统计、微积分、偏导数、最优化、特征值与 PCA 的核心公式，以及机器学习常用函数（sigmoid、tanh、ReLU、MSE、交叉熵、softmax），并通过三个实战示例，由 X 三兄弟以公式图鉴检索器的方式为您引导。">
 <meta property="og:type" content="article"><meta property="og:title" content="第 15 章 总复习 — 公式图鉴与实战示例 | 数学图鉴 — 人工智能的数学基础"><meta property="og:description" content="数学图鉴第 15 章。汇总线性代数、概率、统计、微积分、偏导数、最优化、特征值与 PCA 的核心公式，以及机器学习常用函数（sigmoid、tanh、ReLU、MSE、交叉熵、softmax），并通过三个实战示例，由 X 三兄弟以公式图鉴检索器的方式为您引导。">
-<meta property="og:image" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/img/og/ch15.png"><meta property="og:url" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/15_quick_revision.html"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/img/og/ch15.png"><meta property="og:url" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/15_quick_revision.zh.html"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -409,6 +409,7 @@ pre.out{background:#0f1720;color:#d8e6f0}
 <!-- /lab-kg:head -->
 
 
+
 <link rel="alternate" hreflang="ko" href="15_quick_revision.html"><link rel="alternate" hreflang="en" href="15_quick_revision.en.html"><link rel="alternate" hreflang="zh-CN" href="15_quick_revision.zh.html"><link rel="alternate" hreflang="ja" href="15_quick_revision.ja.html"><link rel="alternate" hreflang="uz" href="15_quick_revision.uz.html"><link rel="alternate" hreflang="ru" href="15_quick_revision.ru.html"><link rel="alternate" hreflang="vi" href="15_quick_revision.vi.html"><link rel="alternate" hreflang="x-default" href="15_quick_revision.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans SC",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
@@ -429,7 +430,7 @@ pre.out{background:#0f1720;color:#d8e6f0}
 <main>
 <section class="sec" id="plain" aria-labelledby="h-plain"><div class="wrap"><h2 id="h-plain">致初次阅读的你——用3句话概括本章</h2><ol class="plain3"><li><b>内容</b>八个领域的核心公式、ML 函数六个（sigmoid、tanh、ReLU、MSE、交叉熵、softmax）、实战示例三个。</li><li><b>为什么重要</b>把公式和“用在哪里”放在一起重看，分别学过的章节就会连成一条线。</li><li><b>在 AI 中</b>神经网络一层 = 矩阵乘法（第4章）+ 激活函数（本章）；学习 = 损失函数（本章）+ 梯度下降（第13章）。</li></ol>
 <p class="plain-note">不需要懂代码和公式。每个条目先给出“先用语言说”和“用数字试一次”，式子只有展开“用式子看”时才出现。在这里停一下也没关系。</p>
-<details class="abbr"><summary>Symbol and abbreviation guide (7)</summary><div class="abbr-list"><div><b>σ(x)</b> <span>sigma x（sigmoid）</span> — 把数压到 0~1 的函数</div><div><b>tanh</b> <span>双曲正切</span> — 把数压到 −1~1 的函数</div><div><b>ReLU</b> <span>Rectified Linear Unit</span> — 负数为 0，正数原样保留</div><div><b>MSE</b> <span>Mean Squared Error</span> — 均方误差</div><div><b>ŷ</b> <span>y hat</span> — 模型的预测值</div><div><b>H</b> <span>Hessian 矩阵</span> — 二阶偏导数的表</div><div><b>s²</b> <span>样本方差</span> — 除以 n − 1 的方差</div></div></details></div></section>
+<details class="abbr"><summary>符号与英文缩写解释（7 个）</summary><div class="abbr-list"><div><b>σ(x)</b> <span>sigma x（sigmoid）</span> — 把数压到 0~1 的函数</div><div><b>tanh</b> <span>双曲正切</span> — 把数压到 −1~1 的函数</div><div><b>ReLU</b> <span>Rectified Linear Unit</span> — 负数为 0，正数原样保留</div><div><b>MSE</b> <span>Mean Squared Error</span> — 均方误差</div><div><b>ŷ</b> <span>y hat</span> — 模型的预测值</div><div><b>H</b> <span>Hessian 矩阵</span> — 二阶偏导数的表</div><div><b>s²</b> <span>样本方差</span> — 除以 n − 1 的方差</div></div></details></div></section>
 <section class="sec" id="cast" aria-labelledby="h-cast" style="padding:18px 0 0;border:0"><div class="wrap"><h3 id="h-cast">研究所成员——轮流为你讲解十五章</h3>
 <div class="cast" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))"><div class="castc" style="--cc:var(--c-doc)"><img data-mood="doc_board" alt="" aria-hidden="true"><div><b>Doctor</b><p>研究所负责人。每章用情境提问开场，以解读语句收尾。</p></div></div><div class="castc" style="--cc:var(--c-asst)"><img data-mood="asst_smile" alt="" aria-hidden="true"><div><b>助手 Haru</b><p>公式负责人。逐个读懂符号，先讲清含义。</p></div></div><div class="castc" style="--cc:var(--c-fly)"><img data-mood="fly_point" alt="" aria-hidden="true"><div><b>助手 果蝇</b><p>实验负责人。说“点这个看看”打开实验台，并怀疑答案是否合理。</p></div></div><div class="castc" style="--cc:var(--c-robo)"><img data-mood="robo_calc" alt="" aria-hidden="true"><div><b>助手 算盘宝</b><p>计算负责人。一秒给出答案，但有时太快。AI 判断专区的常客。</p></div></div><div class="castc" style="--cc:var(--c-sia)"><img data-mood="sia_smile" alt="" aria-hidden="true"><div><b>西娅</b><p>直觉派研究员。先拿出比喻，问“所以是这样的吧？”</p></div></div><div class="castc" style="--cc:var(--c-moa)"><img data-mood="moa_smile" alt="" aria-hidden="true"><div><b>莫雅</b><p>细致派研究员。问“那总是这样吗？”追问条件与例外。</p></div></div><div class="castc" style="--cc:var(--c-x)"><img data-mood="x1_hint" alt="" aria-hidden="true"><div><b>X1</b><p>最年幼的研究员。总是举手提出奇怪的问题。</p></div></div><div class="castc" style="--cc:var(--c-x)"><img data-mood="x2_hint" alt="" aria-hidden="true"><div><b>X2</b><p>最年幼的研究员。做笔记最认真。</p></div></div><div class="castc host" style="--cc:var(--c-x)"><img data-mood="x3_hint" alt="" aria-hidden="true"><div><b>X3 · 本章导览</b><p>最年幼的研究员。游戏与测验时间最兴奋。</p></div></div></div></div></section>
 <section class="sec" id="open" aria-labelledby="h-open"><div class="wrap">
@@ -1041,53 +1042,53 @@ W.gd=function(P){P.innerHTML='<div class="ptitle">寻找碗底 — 学习率 α 
     var g=F.g;g.strokeStyle=C('--c-fly');g.lineWidth=1.6;g.beginPath();p.forEach(function(th,i){var x=clamp(th,-6,6),y=Math.min(th*th,36);if(i)g.lineTo(F.X(x),F.Y(y));else g.moveTo(F.X(x),F.Y(y));});g.stroke();p.forEach(function(th,i){if(Math.abs(th)<=6)dot(F,th,th*th,i===0?C('--amber'):i===p.length-1?C('--gfp'):C('--c-fly'),i===0||i===p.length-1?5.5:3.5);});
     var L=p.map(function(x){return x*x;}),mxL=Math.min(Math.max.apply(null,L),1e4),F2=frame($('#gd_cv2'),[0,n],[0,mxL*1.1||1],{xl:'步',yl:'损失'});curve(F2,function(x){var i=Math.round(x);return L[clamp(i,0,n)];},0,n,C('--c-fly'));
     var r=1-2*a,last=p[p.length-1],st=Math.abs(r)>=1?(Math.abs(r)===1?'原地往返':'发散'):(r<0?'锯齿状收敛':'收敛');setv('gd_last',f2(last,4));setv('gd_loss',f2(last*last,4));setv('gd_ratio',f2(r,2));setv('gd_st',st);
-    setv('gd_m',{'수렴':'α = '+a+'：每步 θ 乘以 '+f2(r,2)+'而缩小，逐渐接近底部（0）。'+(a<0.05?'如果太小，到达底部需要很长时间。':''),'지그재그로 수렴':'α is greater than 0.5, so it overshoots the floor and lands on the opposite side, but the overshoot shrinks and it eventually settles at the floor.','제자리 왕복':'α = 1: θ '+t+' and '+(-t)+' keep bouncing back and forth forever.','발산':'α is greater than 1, so each step lands farther from the floor (loss explodes). This is what happens when the learning rate is too large.'}[st]);}
+    setv('gd_m',{'수렴':'α = '+a+'：每步 θ 乘以 '+f2(r,2)+'而缩小，逐渐接近底部（0）。'+(a<0.05?'如果太小，到达底部需要很长时间。':''),'지그재그로 수렴':'α大于0.5，所以会越过谷底落到另一侧，但越过的幅度越来越小，最终会落到谷底附近。','제자리 왕복':'α = 1: θ '+t+' and '+(-t)+' 之间永远来回跳动。','발산':'α大于1，每一步都离谷底更远（损失爆炸）。学习率过大时就会出现这种情况。'}[st]);}
   bind(P,draw);U.reg($('#gd_cv'),function(dt){if(!dt)draw();});draw();};
 
 /* 14 고유벡터·PCA */
-W.pca=function(P){P.innerHTML='<div class="ptitle">Finding the principal axis of data — eigenvectors of the covariance matrix</div><div class="ctrl" id="pc_b"></div><div id="pc_c1">'+slider('pc_ang','Tilt of the point cloud (°)',-80,80,5,40)+slider('pc_sp','Elongation (long axis ÷ short axis)',1,6,0.5,3)+
-  '<div class="ctrl"><button class="bt" type="button" id="pc_pj" aria-pressed="false">Drop onto PC1 (2D → 1D)</button></div></div><div id="pc_c2" style="display:none">'+slider('pc_a','a',0,5,0.5,4)+slider('pc_bb','b (= c)',-3,3,0.5,1)+slider('pc_d','d',0,5,0.5,3)+'</div>'+
-  '<div class="row2"><canvas class="cv tall" id="pc_cv" aria-label="点云与主成分"></canvas><div>'+rd([['pc_l1','λ₁ (large eigenvalue)'],['pc_l2','λ₂'],['pc_ex','Share explained by PC1'],['pc_v1','Eigenvector v₁']])+'<div class="msg" id="pc_m"></div></div></div>';
+W.pca=function(P){P.innerHTML='<div class="ptitle">寻找数据的主轴 —— 协方差矩阵的特征向量</div><div class="ctrl" id="pc_b"></div><div id="pc_c1">'+slider('pc_ang','点云的倾斜角度 (°)',-80,80,5,40)+slider('pc_sp','细长程度（长轴 ÷ 短轴）',1,6,0.5,3)+
+  '<div class="ctrl"><button class="bt" type="button" id="pc_pj" aria-pressed="false">投影到 PC1 上（二维 → 一维）</button></div></div><div id="pc_c2" style="display:none">'+slider('pc_a','a',0,5,0.5,4)+slider('pc_bb','b (= c)',-3,3,0.5,1)+slider('pc_d','d',0,5,0.5,3)+'</div>'+
+  '<div class="row2"><canvas class="cv tall" id="pc_cv" aria-label="点云与主成分"></canvas><div>'+rd([['pc_l1','λ₁ (large eigenvalue)'],['pc_l2','λ₂'],['pc_ex','PC1 解释的部分'],['pc_v1','Eigenvector v₁']])+'<div class="msg" id="pc_m"></div></div></div>';
   var mode='data',proj=false;
   function draw(){var F=frame($('#pc_cv'),[-6,6],[-6,6],{sx:2,sy:2}),g=F.g,E;
     if(mode==='data'){var an=sv('pc_ang')*Math.PI/180,sp=sv('pc_sp'),r=rng(5),X=[],Y=[];setv('pc_ang_v',sv('pc_ang')+'°');setv('pc_sp_v',f2(sp));
       for(var i=0;i<80;i++){var u=gauss(r)*1.2*Math.sqrt(sp),v=gauss(r)*1.2/Math.sqrt(sp);X.push(u*Math.cos(an)-v*Math.sin(an));Y.push(u*Math.sin(an)+v*Math.cos(an));}
       var mx=calc.mean(X),my=calc.mean(Y);X=X.map(function(x){return x-mx;});Y=Y.map(function(y){return y-my;});var a=calc.varp(X),b=calc.cov(X,Y),d=calc.varp(Y);E=calc.eig2(a,b,d);
       for(i=0;i<X.length;i++){if(proj){var t=X[i]*E.v1[0]+Y[i]*E.v1[1];g.strokeStyle='rgba(22,33,43,.18)';g.beginPath();g.moveTo(F.X(X[i]),F.Y(Y[i]));g.lineTo(F.X(t*E.v1[0]),F.Y(t*E.v1[1]));g.stroke();dot(F,t*E.v1[0],t*E.v1[1],C('--gfp'),3.5);}dot(F,X[i],Y[i],proj?'rgba(30,85,200,.35)':C('--info'),3.5);}
-      setv('pc_m','Covariance matrix Σ = [['+f2(a,2)+', '+f2(b,2)+'], ['+f2(b,2)+', '+f2(d,2)+']]. The red arrow (PC1) is the direction where the points spread most; the orange one (PC2) is perpendicular to it. '+(proj?'The green dots are what you get dropping everything onto the PC1 line — two numbers reduced to one, keeping '+f2(100*E.l1/(E.l1+E.l2),1)+'% of the spread.':'Press the button to reduce 2D to 1D.'));}
+      setv('pc_m','Covariance matrix Σ = [['+f2(a,2)+', '+f2(b,2)+'], ['+f2(b,2)+', '+f2(d,2)+']]。红色箭头（PC1）是点分布最宽的方向，橙色（PC2）与之垂直。'+(proj?'绿色点是沿 PC1 这一条线投影后的样子——两个数被压成了一个，但分散程度'+f2(100*E.l1/(E.l1+E.l2),1)+'% 被保留了。':'点击按钮，把二维压缩成一维看看。'));}
     else{var A=[sv('pc_a'),sv('pc_bb'),sv('pc_d')];['a','bb','d'].forEach(function(k){setv('pc_'+k+'_v',f2(sv('pc_'+k)));});E=calc.eig2(A[0],A[1],A[2]);
       g.strokeStyle='rgba(22,33,43,.35)';g.beginPath();for(var k=0;k<=100;k++){var th=2*Math.PI*k/100;if(k)g.lineTo(F.X(Math.cos(th)),F.Y(Math.sin(th)));else g.moveTo(F.X(1),F.Y(0));}g.stroke();
       g.strokeStyle=C('--info');g.lineWidth=2;g.beginPath();for(k=0;k<=100;k++){th=2*Math.PI*k/100;var x=Math.cos(th),y=Math.sin(th),px=A[0]*x+A[1]*y,py=A[1]*x+A[2]*y;if(k)g.lineTo(F.X(px),F.Y(py));else g.moveTo(F.X(px),F.Y(py));}g.stroke();
-      setv('pc_m','Mapping the gray circle (all arrows of length 1) through A = [['+A[0]+', '+A[1]+'], ['+A[1]+', '+A[2]+']] gives a blue ellipse. Most arrows change direction, but along the eigenvector directions the direction is preserved and only the length is scaled by λ (Ax = λx). '+(A[0]===4&&A[1]===1&&A[2]===3?'Example values: λ = (7 ± √5)/2 ≈ 4.618, 2.382.':''));}
+      setv('pc_m','把灰色圆（所有长度为 1 的箭头）经 A = [['+A[0]+', '+A[1]+'], ['+A[1]+', '+A[2]+']] 变换后得到蓝色椭圆。大多数箭头的方向都会改变，但特征向量方向保持不变，只是长度变为 λ 倍（Ax = λx）。'+(A[0]===4&&A[1]===1&&A[2]===3?'Example values: λ = (7 ± √5)/2 ≈ 4.618, 2.382.':''));}
     var s1=Math.sqrt(Math.max(E.l1,0)),s2=Math.sqrt(Math.max(E.l2,0)),k1=mode==='data'?2*s1:E.l1,k2=mode==='data'?2*s2:E.l2;arrowV(F,0,0,E.v1[0]*k1,E.v1[1]*k1,C('--c-fly'),3);arrowV(F,0,0,E.v2[0]*k2,E.v2[1]*k2,C('--amber'),3);
     txt(F,E.v1[0]*k1,E.v1[1]*k1,'v₁',C('--c-fly'));txt(F,E.v2[0]*k2,E.v2[1]*k2,'v₂',C('--amber'));
     setv('pc_l1',f2(E.l1,3));setv('pc_l2',f2(E.l2,3));setv('pc_ex',E.l1+E.l2>0?f2(100*E.l1/(E.l1+E.l2),1)+'%':'—');setv('pc_v1','('+f2(E.v1[0],3)+', '+f2(E.v1[1],3)+')');}
-  bbar($('#pc_b'),[['data','Data point cloud (PCA)'],['mat','Stretching a circle with matrix A (eigenvectors)']],mode,function(v){mode=v;$('#pc_c1').style.display=v==='data'?'':'none';$('#pc_c2').style.display=v==='mat'?'':'none';draw();});
+  bbar($('#pc_b'),[['data','数据点云 (PCA)'],['mat','用矩阵 A 拉伸圆（特征向量）']],mode,function(v){mode=v;$('#pc_c1').style.display=v==='data'?'':'none';$('#pc_c2').style.display=v==='mat'?'':'none';draw();});
   $('#pc_pj').onclick=function(){proj=!proj;this.setAttribute('aria-pressed',proj);draw();};bind(P,draw);U.reg($('#pc_cv'),function(dt){if(!dt)draw();});draw();};
 
 /* 15 공식 도감 검색 */
-var FORM=[['01','函数','y = f(x)','one output y for one input x','01_math_basics.html#m01-function'],['01','linear function','f(x) = ax + b','slope a, intercept b','01_math_basics.html#m01-types'],['01','domain and range','√x: x ≥ 0, y ≥ 0','allowed inputs and possible outputs','01_math_basics.html#m01-domain'],
-  ['02','matrix size','m × n','行 m 个，列 n 个','02_linear_algebra.html#m02-dim'],['02','转置','(Aᵀ)ᵢⱼ = Aⱼᵢ','swap rows and columns','02_linear_algebra.html#m02-notation'],['02','data matrix','X ∈ ℝ^(m×n)','rows = samples, columns = features','02_linear_algebra.html#m02-data'],
-  ['03','vector addition','a + b = [a₁+b₁, …]','对应位置','03_vector_ops.html#m03-add'],['03','点积','a·b = a₁b₁ + … + aₙbₙ','one number measuring similarity','03_vector_ops.html#m03-dot'],['03','norm (L2)','‖v‖ = √(v₁² + … + vₙ²)','arrow length','03_vector_ops.html#m03-norm'],['03','cosine similarity','cos θ = a·b / (‖a‖‖b‖)','how similar the directions are','03_vector_ops.html#m03-angle'],
-  ['04','matrix product','(AB)ᵢⱼ = Σₖ AᵢₖBₖⱼ','row × column','04_matrix_ops.html#m04-mul'],['04','inverse matrix (2×2)','A⁻¹ = 1/(ad−bc)·[[d, −b], [−c, a]]','only when ad − bc ≠ 0','04_matrix_ops.html#m04-inv'],['04','identity matrix','AI = IA = A','multiplying leaves it unchanged','04_matrix_ops.html#m04-identity'],
-  ['05','matrix equation','Ax = b','coefficients × unknowns = constants','05_linear_systems.html#m05-matrix'],['05','solve by inverse','x = A⁻¹b','when det A ≠ 0','05_linear_systems.html#m05-inverse'],['05','Cramer\'s rule','x = det(Aₓ)/det(A)','determinant with a swapped column','05_linear_systems.html#m05-cramer'],['05','normal equation','β = (XᵀX)⁻¹Xᵀy','answer to linear regression','05_linear_systems.html#m05-regression'],
-  ['06','range of probability','0 ≤ P(E) ≤ 1','0 impossible, 1 certain','06_probability.html#m06-what'],['06','古典概率','P(E) = favorable cases ÷ total cases','when all outcomes are equally likely','06_probability.html#m06-classic'],['06','补事件','P(Eᶜ) = 1 − P(E)','probability it does not happen','06_probability.html#m06-complement'],['06','addition rule','P(A∪B) = P(A) + P(B) − P(A∩B)','subtract the overlap once','06_probability.html#m06-union'],['06','multiplication rule (independent)','P(A∩B) = P(A)P(B)','when there is no mutual influence','06_probability.html#m06-mult'],
-  ['07','conditional probability','P(A|B) = P(A∩B)/P(B)','A given that B has happened','07_bayes.html#m07-formula'],['07','Bayes\' theorem','P(A|B) = P(B|A)P(A)/P(B)','revise belief with new evidence','07_bayes.html#m07-bayes'],
-  ['08','平均数','x̄ = Σxᵢ / n','add them all and divide by the count','08_statistics.html#m08-center'],['08','population variance','σ² = Σ(xᵢ−μ)² / n','mean of squared deviations from the mean','08_statistics.html#m08-spread'],['08','sample variance','s² = Σ(xᵢ−x̄)² / (n−1)','estimate the population from a sample','15_quick_revision.html#m15-stat'],['08','IQR','IQR = Q3 − Q1','width of the middle half','08_statistics.html#m08-quartile'],
-  ['09','伯努利','P(X=x) = pˣ(1−p)¹⁻ˣ','a single trial','09_distributions.html#m09-bern'],['09','二项','P(X=k) = C(n,k)pᵏ(1−p)ⁿ⁻ᵏ','k successes in n trials','09_distributions.html#m09-binom'],['09','泊松','P(X=k) = e^−λ λᵏ / k!','number of events in a fixed time','09_distributions.html#m09-pois'],['09','正态','f(x) = e^(−(x−μ)²/2σ²) / (σ√2π)','bell-shaped','09_distributions.html#m09-normal'],['09','指数','f(x) = λe^(−λx)','等待时间','09_distributions.html#m09-expo'],
-  ['10','covariance','Cov(X,Y) = Σ(xᵢ−x̄)(yᵢ−ȳ) / n','direction in which they move together','10_correlation.html#m10-cov'],['10','correlation coefficient','r = Cov(X,Y) / (σXσY)','−1 ≤ r ≤ 1, unitless','10_correlation.html#m10-corr'],
-  ['11','导数的定义','f′(x) = lim(h→0) [f(x+h) − f(x)]/h','instantaneous slope','11_calculus.html#m11-deriv'],['11','power rule','(xⁿ)′ = nxⁿ⁻¹','指数降一次，放到前面','11_calculus.html#m11-table'],['11','chain rule','(f(g(x)))′ = f′(g(x))·g′(x)','外层导数 × 内层导数','11_calculus.html#m11-rules'],['11','定积分','∫ₐᵇ f(x)dx = F(b) − F(a)','area under a curve','11_calculus.html#m11-definite'],
-  ['12','partial derivative','∂f/∂x','other variables held fixed','12_gradient.html#m12-what'],['12','梯度','∇f = (∂f/∂x₁, …, ∂f/∂xₙ)','最陡上升方向','12_gradient.html#m12-grad'],['12','切平面','z = f(a,b) + fₓ(x−a) + f_y(y−b)','flat local approximation at a point','12_gradient.html#m12-tangent'],
-  ['13','optimization','θ* = argmin f(θ)','the θ that minimizes loss','13_optimization.html#m13-what'],['13','梯度下降','θ_new = θ_old − α∇f(θ)','one step downhill','13_optimization.html#m13-gd'],['13','MSE 损失','J = (1/m) Σ(yᵢ − ŷᵢ)²','mean of squared errors','13_optimization.html#m13-example'],
-  ['14','eigenvalue equation','Ax = λx','direction unchanged, length scaled by λ','14_eigen_pca.html#m14-what'],['14','characteristic equation','det(A − λI) = 0','formula for finding λ','14_eigen_pca.html#m14-find'],['14','trace and determinant','tr A = Σλᵢ, det A = Πλᵢ','check with the eigenvalues','14_eigen_pca.html#m14-props'],['14','PCA transformation','Z = X_centered · W','move onto the principal components','14_eigen_pca.html#m14-pca'],
-  ['15','sigmoid','σ(x) = 1/(1+e⁻ˣ)','turn into a 0–1 probability','15_quick_revision.html#m15-func'],['15','ReLU','f(x) = max(0, x)','clip negatives to 0','15_quick_revision.html#m15-func'],['15','softmax','σ(zᵢ) = e^zᵢ / Σe^zⱼ','turn scores into a probability distribution','15_quick_revision.html#m15-func'],['15','cross-entropy','J = −(1/m)Σ[y log ŷ + (1−y)log(1−ŷ)]','classification loss','15_quick_revision.html#m15-func'],['15','Hessian 矩阵','Hᵢⱼ = ∂²f/∂xᵢ∂xⱼ','curvature (second derivative)','15_quick_revision.html#m15-opt']];
+var FORM=[['01','函数','y = f(x)','输入 x 对应一个输出 y','01_math_basics.html#m01-function'],['01','linear function','f(x) = ax + b','slope a, intercept b','01_math_basics.html#m01-types'],['01','定义域·值域','√x: x ≥ 0, y ≥ 0','可以输入的值·可能输出的值','01_math_basics.html#m01-domain'],
+  ['02','matrix size','m × n','行 m 个，列 n 个','02_linear_algebra.html#m02-dim'],['02','转置','(Aᵀ)ᵢⱼ = Aⱼᵢ','行列互换','02_linear_algebra.html#m02-notation'],['02','data matrix','X ∈ ℝ^(m×n)','行 = 样本，列 = 特征','02_linear_algebra.html#m02-data'],
+  ['03','vector addition','a + b = [a₁+b₁, …]','对应位置','03_vector_ops.html#m03-add'],['03','点积','a·b = a₁b₁ + … + aₙbₙ','衡量相似程度的一个数','03_vector_ops.html#m03-dot'],['03','norm (L2)','‖v‖ = √(v₁² + … + vₙ²)','arrow length','03_vector_ops.html#m03-norm'],['03','cosine similarity','cos θ = a·b / (‖a‖‖b‖)','方向的相似程度','03_vector_ops.html#m03-angle'],
+  ['04','matrix product','(AB)ᵢⱼ = Σₖ AᵢₖBₖⱼ','row × column','04_matrix_ops.html#m04-mul'],['04','inverse matrix (2×2)','A⁻¹ = 1/(ad−bc)·[[d, −b], [−c, a]]','仅当 ad − bc ≠ 0 时','04_matrix_ops.html#m04-inv'],['04','identity matrix','AI = IA = A','乘后不变','04_matrix_ops.html#m04-identity'],
+  ['05','matrix equation','Ax = b','系数 × 未知数 = 常数','05_linear_systems.html#m05-matrix'],['05','逆矩阵解法','x = A⁻¹b','when det A ≠ 0','05_linear_systems.html#m05-inverse'],['05','Cramer\'s rule','x = det(Aₓ)/det(A)','替换列后的行列式','05_linear_systems.html#m05-cramer'],['05','normal equation','β = (XᵀX)⁻¹Xᵀy','线性回归的答案','05_linear_systems.html#m05-regression'],
+  ['06','概率范围','0 ≤ P(E) ≤ 1','0 impossible, 1 certain','06_probability.html#m06-what'],['06','古典概率','P(E) = 有利情况数 ÷ 总情况数','所有结果等可能时','06_probability.html#m06-classic'],['06','补事件','P(Eᶜ) = 1 − P(E)','不发生的概率','06_probability.html#m06-complement'],['06','addition rule','P(A∪B) = P(A) + P(B) − P(A∩B)','减去重叠部分一次','06_probability.html#m06-union'],['06','乘法法则（独立）','P(A∩B) = P(A)P(B)','互不影响时','06_probability.html#m06-mult'],
+  ['07','conditional probability','P(A|B) = P(A∩B)/P(B)','在 B 已发生的条件下 A 发生','07_bayes.html#m07-formula'],['07','Bayes\' theorem','P(A|B) = P(B|A)P(A)/P(B)','用新证据修正信念','07_bayes.html#m07-bayes'],
+  ['08','平均数','x̄ = Σxᵢ / n','全部相加再除以个数','08_statistics.html#m08-center'],['08','population variance','σ² = Σ(xᵢ−μ)² / n','与均值偏离程度的平方平均','08_statistics.html#m08-spread'],['08','sample variance','s² = Σ(xᵢ−x̄)² / (n−1)','用样本估计总体','15_quick_revision.html#m15-stat'],['08','IQR','IQR = Q3 − Q1','中间一半的宽度','08_statistics.html#m08-quartile'],
+  ['09','伯努利','P(X=x) = pˣ(1−p)¹⁻ˣ','a single trial','09_distributions.html#m09-bern'],['09','二项','P(X=k) = C(n,k)pᵏ(1−p)ⁿ⁻ᵏ','n 次中成功 k 次','09_distributions.html#m09-binom'],['09','泊松','P(X=k) = e^−λ λᵏ / k!','固定时间内发生的次数','09_distributions.html#m09-pois'],['09','正态','f(x) = e^(−(x−μ)²/2σ²) / (σ√2π)','bell-shaped','09_distributions.html#m09-normal'],['09','指数','f(x) = λe^(−λx)','等待时间','09_distributions.html#m09-expo'],
+  ['10','covariance','Cov(X,Y) = Σ(xᵢ−x̄)(yᵢ−ȳ) / n','一起变化的方向','10_correlation.html#m10-cov'],['10','correlation coefficient','r = Cov(X,Y) / (σXσY)','−1 ≤ r ≤ 1, unitless','10_correlation.html#m10-corr'],
+  ['11','导数的定义','f′(x) = lim(h→0) [f(x+h) − f(x)]/h','instantaneous slope','11_calculus.html#m11-deriv'],['11','power rule','(xⁿ)′ = nxⁿ⁻¹','指数降一次，放到前面','11_calculus.html#m11-table'],['11','chain rule','(f(g(x)))′ = f′(g(x))·g′(x)','外层导数 × 内层导数','11_calculus.html#m11-rules'],['11','定积分','∫ₐᵇ f(x)dx = F(b) − F(a)','曲线下面积','11_calculus.html#m11-definite'],
+  ['12','partial derivative','∂f/∂x','其他变量固定','12_gradient.html#m12-what'],['12','梯度','∇f = (∂f/∂x₁, …, ∂f/∂xₙ)','最陡上升方向','12_gradient.html#m12-grad'],['12','切平面','z = f(a,b) + fₓ(x−a) + f_y(y−b)','一点处的平坦近似','12_gradient.html#m12-tangent'],
+  ['13','optimization','θ* = argmin f(θ)','使损失最小的 θ','13_optimization.html#m13-what'],['13','梯度下降','θ_new = θ_old − α∇f(θ)','沿下坡迈一步','13_optimization.html#m13-gd'],['13','MSE 损失','J = (1/m) Σ(yᵢ − ŷᵢ)²','误差平方的平均','13_optimization.html#m13-example'],
+  ['14','eigenvalue equation','Ax = λx','方向不变，长度变为 λ 倍','14_eigen_pca.html#m14-what'],['14','characteristic equation','det(A − λI) = 0','求 λ 的式子','14_eigen_pca.html#m14-find'],['14','迹与行列式','tr A = Σλᵢ, det A = Πλᵢ','用特征值验算','14_eigen_pca.html#m14-props'],['14','PCA transformation','Z = X_centered · W','转换到主成分','14_eigen_pca.html#m14-pca'],
+  ['15','sigmoid','σ(x) = 1/(1+e⁻ˣ)','转换为 0~1 的概率','15_quick_revision.html#m15-func'],['15','ReLU','f(x) = max(0, x)','负数变为 0','15_quick_revision.html#m15-func'],['15','softmax','σ(zᵢ) = e^zᵢ / Σe^zⱼ','把分数变为概率分布','15_quick_revision.html#m15-func'],['15','cross-entropy','J = −(1/m)Σ[y log ŷ + (1−y)log(1−ŷ)]','classification loss','15_quick_revision.html#m15-func'],['15','Hessian 矩阵','Hᵢⱼ = ∂²f/∂xᵢ∂xⱼ','弯曲程度（二阶导数）','15_quick_revision.html#m15-opt']];
 W.revise=function(P){P.innerHTML='<div class="ptitle">Formula guide — '+FORM.length+'按名称、符号或含义查找公式</div><input type="text" id="rv_q" placeholder="例如：点积、方差、λ、导数、概率" aria-label="查找公式"><div class="ctrl" style="margin-top:8px"><button class="bt primary" type="button" id="rv_card">抽一张公式卡</button><button class="bt" type="button" id="rv_show">查看答案</button><span id="rv_cnt" class="muted" style="font-size:14px"></span></div><div class="msg" id="rv_c">抽到卡片时只显示名称。先在脑中回想公式，再点击"查看答案"。</div><div class="tblwrap"><table class="cmp" id="rv_tb"></table></div>';
   var cur=null,r=rng(3);function draw(){var q=$('#rv_q').value.trim().toLowerCase(),rows=FORM.filter(function(f){return !q||f.join(' ').toLowerCase().indexOf(q)>=0;});setv('rv_cnt',rows.length+' items');
-    $('#rv_tb').innerHTML='<thead><tr><th>Ch.</th><th>Name</th><th>Formula</th><th>Meaning</th></tr></thead><tbody>'+rows.map(function(f){return '<tr><td>'+f[0]+'</td><td><a href="'+f[4]+'">'+f[1]+'</a></td><td style="white-space:nowrap">'+f[2]+'</td><td>'+f[3]+'</td></tr>';}).join('')+'</tbody>';}
-  $('#rv_card').onclick=function(){cur=FORM[Math.floor(r()*FORM.length)];setv('rv_c','<b>'+cur[1]+'</b> ('+cur[0]+' — try recalling the formula.');};$('#rv_show').onclick=function(){if(cur)setv('rv_c','<b>'+cur[1]+'</b>: '+cur[2]+' — '+cur[3]+' <a href="'+cur[4]+'">View in guide</a>');};
+    $('#rv_tb').innerHTML='<thead><tr><th>章</th><th>名称</th><th>式</th><th>含义</th></tr></thead><tbody>'+rows.map(function(f){return '<tr><td>'+f[0]+'</td><td><a href="'+f[4]+'">'+f[1]+'</a></td><td style="white-space:nowrap">'+f[2]+'</td><td>'+f[3]+'</td></tr>';}).join('')+'</tbody>';}
+  $('#rv_card').onclick=function(){cur=FORM[Math.floor(r()*FORM.length)];setv('rv_c','<b>'+cur[1]+'</b> ('+cur[0]+'章) —— 试着回忆一下式子。');};$('#rv_show').onclick=function(){if(cur)setv('rv_c','<b>'+cur[1]+'</b>: '+cur[2]+' — '+cur[3]+' <a href="'+cur[4]+'">在图鉴中查看</a>');};
   $('#rv_q').addEventListener('input',draw);draw();};
 
-function mountAll(){$$('[data-w]').forEach(function(p){var f=W[p.dataset.w];if(f)try{f(p);}catch(e){p.innerHTML='<p class="msg">A problem occurred while opening the lab: '+U.esc(e.message)+'</p>';if(window.console)console.error(e);}});}
+function mountAll(){$$('[data-w]').forEach(function(p){var f=W[p.dataset.w];if(f)try{f(p);}catch(e){p.innerHTML='<p class="msg">打开实验台时出了问题：'+U.esc(e.message)+'</p>';if(window.console)console.error(e);}});}
 function copyButtons(){$$('button.cpy').forEach(function(b){b.onclick=function(){var t=$('#'+b.dataset.copy).innerText;function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='复制';},1500);}
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,function(){fallback(t);ok();});else{fallback(t);ok();}};});
   function fallback(t){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}ta.remove();}}
@@ -1127,10 +1128,10 @@ var TYPE={Concept:['概念','#82b8ff'],Method:['方法','#5ee39c'],BioAnalogue:[
   Account:['Account item','#b8a27a'],Indicator:['Official indicator','#7fd1a8'],Distribution:['Probability distribution','#9ab0d0'],Framework:['Analysis framework','#d98c6a'],
   Definition:['Definition','#a8c8f0'],Theorem:['Theorem','#f0a8c8'],Axiom:['Axiom','#e0c070'],Proof:['Proof','#c0a0e0'],Structure:['Mathematical object','#90d0c0'],Estimator:['Estimator','#b0d890']};
 var REL={prerequisiteOf:'Prerequisite',hasLimitation:'局限',addressedBy:'Resolved',partOf:'Partial',bioAnalogueOf:'Biological analogy',
-  contrastsWith:'Contrast',supports:'Support',assertedIn:'出处',evaluatedBy:'Evaluated by indicators',evaluatedOn:'Evaluated by data',
+  contrastsWith:'Contrast',supports:'Support',assertedIn:'出处',evaluatedBy:'用指标评估',evaluatedOn:'用数据评估',
   demonstratedBy:'Simulation',raises:'Raises a question',relatedTo:'Related',solves:'Open problem',analogyOf:'比喻',assesses:'Quiz check',
   broader:'Parent topic',explainedIn:'Where explained',inspiredBy:'Idea',assumes:'Assumption',derivedFrom:'Derived',governedBy:'Standard',
-  supersededBy:'Replaced by a revision',measuredBy:'Judged by indicators',appliesIn:'Jurisdiction',
+  supersededBy:'用修订替代',measuredBy:'用指标做标记',appliesIn:'Jurisdiction',
   implies:'Implication',specialCaseOf:'Special case',equivalentTo:'Equivalence',provedBy:'Proof',instanceOf:'例',counterexampleTo:'Counterexample'};
 function tl(t){return (TYPE[t]||[t])[0];} function tc(t){return (TYPE[t]||[0,'#9d9bb8'])[1];}
 function pn(p){return p.replace(/^lab:/,'');}
@@ -1273,17 +1274,17 @@ function filterScope(KG,scope){
 }
 function readme(meta,g,refs){
   var un=refs.filter(function(r){var v=r.lab&&r.lab.verified; return !v||Object.keys(v).some(function(k){return !v[k];});});
-  return ['Ontology & bibliography bundle — '+meta.title,'Series: '+meta.series+' '+meta.number+' · version '+meta.version+' · created '+meta.date,'',
+  return ['本体·文献包 — '+meta.title,'Series: '+meta.series+' '+meta.number+' · version '+meta.version+' · created '+meta.date,'',
    'Scope: '+(g.scope||'all')+' · nodes '+g.nodes.length+' · relations '+g.edges.length+' · references '+refs.length,'',
-   '[Files]','manifest.json list · page_meta.json page bibliography · kg.json neutral graph (source) · kg.jsonld JSON-LD · kg.ttl Turtle',
-   'nodes.csv / edges.csv tables (UTF-8 BOM) · references.csl.json raw references · references.bib BibTeX · references.ris RIS',
-   'provenance.csv claim ↔ source mapping · mermaid.md for diagrams','',
-   '[Cite this page]',pageText(meta),'',
-   '[To verify]',(un.length?un.map(function(r){var v=r.lab.verified;return '- '+r.id+': '+Object.keys(v).filter(function(k){return !v[k];}).join(', ');}).join('\n'):'- All bibliographic entries confirmed'),
-   '- Claim source locations (page / figure numbers) are still empty. Fill in provenance.csv\'s loc from the original text.',
-   '- Page author name, license, and public address left blank. To be filled in by the user.','',
-   '[Rule] IRI for the lab: prefix is '+NS+' (temporary). External ontology IDs are added as skos:exactMatch/closeMatch only when verified.',
-   '[Note] The skeleton areas (lab:topic/*, lab:area/*) are the author\'s draft, not an official classification.'].join('\n');
+   '[Files]','manifest.json 清单 · page_meta.json 页面文献信息 · kg.json 中立图谱（原始） · kg.jsonld JSON-LD · kg.ttl Turtle',
+   'nodes.csv / edges.csv 表（UTF-8 BOM） · references.csl.json 参考文献原始 · references.bib BibTeX · references.ris RIS',
+   'provenance.csv 主张↔文献对应 · mermaid.md 图用','',
+   '[引用本页]',pageText(meta),'',
+   '[To verify]',(un.length?un.map(function(r){var v=r.lab.verified;return '- '+r.id+': '+Object.keys(v).filter(function(k){return !v[k];}).join(', ');}).join('\n'):'- 文献书目条目全部已确认'),
+   '- 主张（Claim）的原文位置（页码·图号）尚未填写。请查看原文后在 provenance.csv 的 loc 中补充。',
+   '- 页面作者姓名·许可证·公开地址已留空，请使用者自行填写。','',
+   '[规则] lab: 前缀 IRI 为'+NS+'（临时）。仅将已确认的外部本体 ID 以 skos:exactMatch/closeMatch 形式写入。',
+   '[注意] 骨架领域（lab:topic/*、lab:area/*）为作者草稿，不是正式分类体系。'].join('\n');
 }
 function buildPackage(scope){
   var KG=J('kg-raw'),REF=J('refs-csl'),META=J('page-meta'); var g=filterScope(KG,scope);
@@ -1364,14 +1365,14 @@ function mountIndex(root){
   var claims=KG.nodes.filter(function(n){return n.type==='Claim';}), csrc=claims.filter(function(n){return (n.source||[]).length;}).length;
   root.innerHTML='<div class="stats"><div><b>'+KG.nodes.length+'</b><span>Item (node)</span></div><div><b>'+KG.edges.length+'</b><span>Relation</span></div>'+
     '<div><b>'+(count.Concept||0)+(count.Method||0)+'</b><span>Concept / method</span></div><div><b>'+(count.BioAnalogue||0)+'</b><span>Biological analogy</span></div>'+
-    '<div><b>'+csrc+'/'+claims.length+'</b><span>Sourced claim</span></div><div><b>'+topics+'</b><span>Skeleton topic link</span></div></div>'+
+    '<div><b>'+csrc+'/'+claims.length+'</b><span>Sourced claim</span></div><div><b>'+topics+'</b><span>骨架主题连接</span></div></div>'+
     '<div class="tools"><input type="search" placeholder="查找 — 权重、overfitting、凯尼恩、气味记忆笔记 …" aria-label="知识索引搜索"></div>'+
     '<div class="tools chips" role="group" aria-label="类型"></div>'+
     '<div class="grid2"><div class="list" role="listbox" aria-label="搜索结果"></div>'+
     '<div><div class="gbox"><canvas aria-label="所选项目及其邻接关系图"></canvas></div><div class="legend"></div>'+
-    '<p class="note gnote">Pick an item and only it and its directly linked neighbors are shown. You can also click a dot in the graph.</p></div></div>'+
-    '<h3>Concept path — the chain of prerequisites and limits</h3><div class="path ladder"></div>'+
-    '<h3>Open questions · to verify</h3><ul class="todo qs"></ul>';
+    '<p class="note gnote">选择一个条目后，只显示与它直接相连的邻居。也可以点击图谱中的点。</p></div></div>'+
+    '<h3>概念整理路径 —— 需要先掌握的内容与局限的链条</h3><div class="path ladder"></div>'+
+    '<h3>开放问题 · 待核实</h3><ul class="todo qs"></ul>';
   // 항목 수 계산 오류 방지: 개념+방법 합
   root.querySelector('.stats div:nth-child(3) b').textContent=(count.Concept||0)+(count.Method||0);
   var inp=root.querySelector('input'), chips=root.querySelector('.chips'), list=root.querySelector('.list'), cv=root.querySelector('canvas');
@@ -1380,7 +1381,7 @@ function mountIndex(root){
     b.onclick=function(){on[t]=!on[t]; b.setAttribute('aria-pressed',on[t]); b.style.background=on[t]?tc(t):''; b.style.borderColor=on[t]?tc(t):''; render();};
     chips.appendChild(b);});
   var lg=root.querySelector('.legend'); types.forEach(function(t){lg.insertAdjacentHTML('beforeend','<span><i style="background:'+tc(t)+'"></i>'+tl(t)+'</span>');});
-  lg.insertAdjacentHTML('beforeend','<span>── arrow: relation direction</span>');
+  lg.insertAdjacentHTML('beforeend','<span>── 箭头：关系方向</span>');
   inp.addEventListener('input',function(){q=inp.value.trim().toLowerCase(); render();});
   function hay(n){return [n.id,n.label&&n.label.ko,n.label&&n.label.en,n.definition&&n.definition.ko,n.altLabel&&[].concat(n.altLabel.ko||[]).join(' ')].join(' ').toLowerCase();}
   function relHtml(n){
@@ -1390,13 +1391,13 @@ function mountIndex(root){
     return h.join('');}
   function render(){
     var arr=KG.nodes.filter(function(n){return on[n.type]&&(!q||hay(n).indexOf(q)>=0);});
-    list.innerHTML=arr.length?'':'<div class="it">No matching items. Check that the type chips aren\'t turned off.</div>';
+    list.innerHTML=arr.length?'':'<div class="it">没有找到对应条目。请检查类别筛选是否被关闭。</div>';
     arr.forEach(function(n){var d=el('div','it'+(sel===n.id?' sel':'')); d.setAttribute('role','option'); d.dataset.id=n.id;
       var alt=n.altLabel&&n.altLabel.ko?' · '+[].concat(n.altLabel.ko).join(', '):'';
       var src=(n.source||[]).length?' · source '+n.source.length:'';
       d.innerHTML='<div class="h"><span class="ty" style="background:'+tc(n.type)+'">'+tl(n.type)+'</span><span class="nm">'+esc(lab(n))+'</span><span class="en">'+esc((n.label&&n.label.en)||'')+esc(alt)+'</span></div>'+
         (n.definition?'<p class="df">'+esc(n.definition.ko)+'</p>':'')+
-        '<div class="more">'+(n.anchor?'<a href="'+n.anchor+'">Go to explanation →</a>':'')+' <span>'+esc(src)+(n.confidence&&n.confidence!=='high'?' · confidence '+n.confidence:'')+'</span><div style="margin-top:6px">'+relHtml(n)+'</div></div>';
+        '<div class="more">'+(n.anchor?'<a href="'+n.anchor+'">查看说明 →</a>':'')+' <span>'+esc(src)+(n.confidence&&n.confidence!=='high'?' · confidence '+n.confidence:'')+'</span><div style="margin-top:6px">'+relHtml(n)+'</div></div>';
       d.onclick=function(ev){var g=ev.target.closest('.rel'); if(g){ if(g.dataset.go)pick(g.dataset.go,true); ev.stopPropagation(); return;}
         if(ev.target.tagName==='A')return; pick(n.id);};
       list.appendChild(d);});
@@ -1445,7 +1446,7 @@ function mountIndex(root){
       if(p.id===sel){c.strokeStyle='#eceaf3';c.lineWidth=2;c.stroke();c.lineWidth=1;}
       var t=lab(n); if(t.length>14)t=t.slice(0,13)+'…'; c.fillStyle=p.id===sel?'#fff':'#d7d4e6'; c.fillText(t,p.X,p.Y-R-5);});
     c.fillStyle='rgba(241,182,70,.9)'; c.font='11px '+getComputedStyle(document.body).fontFamily; c.textAlign='left';
-    c.fillText(sel?'neighbors '+(G.pts.length-1)+' items':'Overview — highly connected items '+G.pts.length+' items',10,18);
+    c.fillText(sel?'neighbors '+(G.pts.length-1)+' items':'概览 — 连接较多的条目 '+G.pts.length+' items',10,18);
   }
   cv.addEventListener('click',function(ev){var r=cv.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top,best=null,bd=400;
     G.pts.forEach(function(p){var d=(p.X-x)*(p.X-x)+(p.Y-y)*(p.Y-y); if(d<bd){bd=d;best=p;}}); if(best)pick(best.id,true);});
@@ -1457,12 +1458,12 @@ function mountIndex(root){
   var html=[]; for(var cur=start;cur&&!seen[cur];cur=nexts[cur]){ seen[cur]=1;
     html.push('<span class="s" data-go="'+cur+'" style="border-color:'+tc('Method')+'">'+esc(lab(N[cur]))+'</span>');
     var lim=OUT[cur].filter(function(e){return e.p==='lab:hasLimitation';})[0];
-    if(lim)html.push('<span class="a">→ limit</span><span class="s lim" data-go="'+lim.o+'">'+esc(lab(N[lim.o]))+'</span>');
+    if(lim)html.push('<span class="a">→ 局限</span><span class="s lim" data-go="'+lim.o+'">'+esc(lab(N[lim.o]))+'</span>');
     if(nexts[cur])html.push('<span class="a">→ resolved</span>');}
-  lad.innerHTML=html.length?html.join(''):'<span class="note">This page has no concept chain.</span>';
+  lad.innerHTML=html.length?html.join(''):'<span class="note">本页没有概念整理链条。</span>';
   lad.addEventListener('click',function(ev){var s=ev.target.closest('[data-go]'); if(s)pick(s.dataset.go,true);});
   var qs=root.querySelector('.qs'); KG.nodes.filter(function(n){return n.type==='Question';}).forEach(function(n){
-    var li=el('li',null,'<b>'+esc(lab(n))+'</b>'+(n.definition?' — '+esc(n.definition.ko):'')+(n.confidence==='low'?' <span class="badge no">To verify</span>':'')+(n.anchor?' <a href="'+n.anchor+'" style="color:var(--gfp,#13733a)">text</a>':''));
+    var li=el('li',null,'<b>'+esc(lab(n))+'</b>'+(n.definition?' — '+esc(n.definition.ko):'')+(n.confidence==='low'?' <span class="badge no">To verify</span>':'')+(n.anchor?' <a href="'+n.anchor+'" style="color:var(--gfp,#13733a)">正文</a>':''));
     qs.appendChild(li);});
   render();
 }
@@ -1481,24 +1482,24 @@ function mountExport(root){
   var verifiedAll=function(r){var v=r.lab&&r.lab.verified; return v&&Object.keys(v).every(function(k){return v[k];});};
   var vb=REF.filter(verifiedAll).length;
   var claims=KG.nodes.filter(function(n){return n.type==='Claim';});
-  var todo=[]; REF.forEach(function(r){var v=r.lab&&r.lab.verified||{}; Object.keys(v).forEach(function(k){if(!v[k])todo.push(r.id+' — '+k+' not verified (left blank)');});});
-  todo.push('claims '+claims.length+' source locations (page / figure numbers) — provenance.csv\'s loc field is empty');
-  todo.push('page author name, license, public address — left blank in page_meta.json');
+  var todo=[]; REF.forEach(function(r){var v=r.lab&&r.lab.verified||{}; Object.keys(v).forEach(function(k){if(!v[k])todo.push(r.id+' — '+k+' 未确认（留空）');});});
+  todo.push('claims '+claims.length+'处原文位置（页码·图号）——provenance.csv 的 loc 项为空');
+  todo.push('页面作者姓名·许可证·公开地址——page_meta.json 中留空');
   var sup={}; KG.edges.forEach(function(e){ if(e.p==='lab:assertedIn'){var k=e.o.replace('lab:work/',''); (sup[k]=sup[k]||[]).push(e.s);} });
   KG.nodes.forEach(function(n){(n.source||[]).forEach(function(s){(sup[s.ref]=sup[s.ref]||[]); if(sup[s.ref].indexOf(n.id)<0)sup[s.ref].push(n.id);});});
   var N={}; KG.nodes.forEach(function(n){N[n.id]=n;});
   var asrc=asstSrc();
-  root.innerHTML='<div class="say" data-who="asst"><img data-who="asst" data-mood="e13" alt="" aria-hidden="true"'+(asrc?' src="'+asrc+'"':'')+'><div><b class="name">Assistant (Haru)</b><p>I did not include any claim without a source in the bundle. Items for a person to verify '+todo.length+' are listed below.</p></div></div>'+
+  root.innerHTML='<div class="say" data-who="asst"><img data-who="asst" data-mood="e13" alt="" aria-hidden="true"'+(asrc?' src="'+asrc+'"':'')+'><div><b class="name">助手（Haru）</b><p>没有出处的主张未放入文献包。需要人工核实的条目共'+todo.length+'条，见下方。</p></div></div>'+
     '<div class="stats"><div><b>'+KG.nodes.length+'</b><span>Node</span></div><div><b>'+KG.edges.length+'</b><span>Relation</span></div><div><b>'+REF.length+'</b><span>Reference</span></div>'+
-    '<div><b>'+Math.round(100*vb/Math.max(1,REF.length))+'%</b><span>References fully verified</span></div>'+
+    '<div><b>'+Math.round(100*vb/Math.max(1,REF.length))+'%</b><span>全部文献已确认的文献</span></div>'+
     '<div><b>'+Math.round(100*claims.filter(function(n){return (n.source||[]).length;}).length/Math.max(1,claims.length))+'%</b><span>Sourced claims</span></div></div>'+
-    '<h3>Cite this page</h3><div class="tools"><button class="tchip cf" data-f="text" aria-pressed="true" style="background:var(--gfp,#13733a);border-color:var(--gfp,#13733a);color:var(--bg,#ffffff)">Plain text</button><button class="tchip cf" data-f="bib" aria-pressed="false">BibTeX</button><button class="tchip cf" data-f="ris" aria-pressed="false">RIS</button><button class="bt cp" type="button">Copy</button></div><pre class="cite pc"></pre>'+
-    '<h3>References — verification badges and supported concepts</h3><div class="refs list"></div>'+
+    '<h3>引用本页</h3><div class="tools"><button class="tchip cf" data-f="text" aria-pressed="true" style="background:var(--gfp,#13733a);border-color:var(--gfp,#13733a);color:var(--bg,#ffffff)">普通文本</button><button class="tchip cf" data-f="bib" aria-pressed="false">BibTeX</button><button class="tchip cf" data-f="ris" aria-pressed="false">RIS</button><button class="bt cp" type="button">复制</button></div><pre class="cite pc"></pre>'+
+    '<h3>参考文献 —— 核实标记与其支撑的概念</h3><div class="refs list"></div>'+
     '<h3>选择范围与格式</h3><div class="tools sc" role="group" aria-label="范围"></div><div class="tools"><button class="bt primary zip" type="button">下载套件 ZIP</button><span class="note zc"></span></div>'+
-    '<div class="files"></div><p class="note">When downloading individual files from the claude.ai screen, .bib·.ris·.ttl·.jsonld names get a .txt suffix (just remove the trailing .txt to restore the original format). Files inside the ZIP keep their original names.</p>'+
-    (META.seeAlso?'<p class="note">To merge bundles from several pages and compare them with the area map, go to <a style="color:var(--gfp,#13733a)" href="'+esc(META.seeAlso)+'"'+(/^https?:/.test(META.seeAlso)?' target="_blank" rel="noopener"':'')+'>Merge area maps (KG_00)</a></p>':'')+
-    '<h3>Items for a person to verify</h3><ul class="todo">'+todo.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
-    '<p class="note">Bundle version 1.0 · created '+esc(META.date)+' · registry '+esc(META.registry||'KG_00_registry (prototype)')+' · lab: prefix '+NS+' (temporary) · skeleton topics (lab:topic/*) are the author\'s draft</p>';
+    '<div class="files"></div><p class="note">在 claude.ai 界面中单独下载文件时，.bib·.ris·.ttl·.jsonld 文件名末尾会带上 .txt（去掉末尾的 .txt 即为原格式）。ZIP 内的文件保持原名。</p>'+
+    (META.seeAlso?'<p class="note">要合并多个页面的文献包并与领域地图对照，请前往 → <a style="color:var(--gfp,#13733a)" href="'+esc(META.seeAlso)+'"'+(/^https?:/.test(META.seeAlso)?' target="_blank" rel="noopener"':'')+'>合并领域地图 (KG_00)</a></p>':'')+
+    '<h3>需要人工核实的条目</h3><ul class="todo">'+todo.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
+    '<p class="note">文献包版本 1.0 · 制作日期'+esc(META.date)+' · registry '+esc(META.registry||'KG_00_registry（原型）')+' · lab: prefix '+NS+'（临时） · 骨架主题（lab:topic/*）为作者草稿</p>';
   var fmt='text', pc=root.querySelector('.pc');
   function cite(){pc.textContent=fmt==='bib'?pageBib(META):fmt==='ris'?pageRis(META):pageText(META);}
   [].forEach.call(root.querySelectorAll('.cf'),function(b){b.onclick=function(){fmt=b.dataset.f; [].forEach.call(root.querySelectorAll('.cf'),function(x){var o=x===b; x.setAttribute('aria-pressed',o); x.style.background=o?'var(--gfp,#13733a)':''; x.style.borderColor=o?'var(--gfp,#13733a)':'';}); cite();};});

@@ -38,7 +38,7 @@ function mount(){if(document.getElementById('i18nSel'))return;
   b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher --><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chương cuối · Sân tập thực hành — Sổ tay toán</title><meta name="description" content="Chương cuối của sổ tay toán. Vận hành và ôn tập bốn hiện trường — cửa hàng đề xuất (tương tự cosin), phòng khám (Bayes), phòng điều khiển học (hạ gradient), phòng nén dữ liệu (PCA) — bằng bảng điều khiển, phiếu điểm và nhiệm vụ.">
-<meta property="og:type" content="article"><meta property="og:title" content="Chương cuối · Sân tập thực hành — Sổ tay toán"><meta property="og:description" content="Chương cuối của sổ tay toán. Vận hành và ôn tập bốn hiện trường — cửa hàng đề xuất (tương tự cosin), phòng khám (Bayes), phòng điều khiển học (hạ gradient), phòng nén dữ liệu (PCA) — bằng bảng điều khiển, phiếu điểm và nhiệm vụ."><meta property="og:image" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/img/og/practice.png"><meta property="og:url" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/practice/"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="article"><meta property="og:title" content="Chương cuối · Sân tập thực hành — Sổ tay toán"><meta property="og:description" content="Chương cuối của sổ tay toán. Vận hành và ôn tập bốn hiện trường — cửa hàng đề xuất (tương tự cosin), phòng khám (Bayes), phòng điều khiển học (hạ gradient), phòng nén dữ liệu (PCA) — bằng bảng điều khiển, phiếu điểm và nhiệm vụ."><meta property="og:image" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/img/og/practice.png"><meta property="og:url" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/practice/index.vi.html"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -412,6 +412,7 @@ pre.out{background:#0f1720;color:#d8e6f0}
 <meta name="citation_author" content="Ahn Sangsun">
 <meta name="dcterms.isPartOf" content="Sổ tay toán — Nền tảng toán học cho trí tuệ nhân tạo">
 <!-- /lab-kg:head -->
+
 
 
 <link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
@@ -1038,7 +1039,7 @@ function compress(){var s=S.compress,rho=ML.sv('cp_r'),k=ML.sv('cp_k');ML.setv('
     ['asst','asst_report','Báo cáo: tương quan ρ = '+f2(rho,2)+'trị riêng PC1 ở '+f2(l[0],2)+', k = '+k+'thì '+f2(ret*100,1)+'% được giữ.'],
     ['fly','fly_magnify',rho<0.3?'Khi các đặc trưng ít chồng lấp, một PC1 có ít việc để làm. Đây là dữ liệu khó nén.':'Khi chồng lấp lớn, thông tin dồn vào ít thành phần chính.'],
     ['robo','robo_calc','k = 1 tiết kiệm 83% dung lượng! Luôn chọn 1!']]);
-  missions('compress',[['Chọn k nhỏ nhất giữ trên 90%',k===nk],['Quan sát bẫy: khi chồng lấp ít (ρ ≤ 0.2), giảm xuống k ≤ 2 thì thông tin còn không đến một nửa',rho<=0.2+1e-9&&k<=2&&ret<0.5],['조건 바꾸기: 겹침이 클 때(ρ ≥ 0.85) k = 1만으로도 90% 이상 남는지 확인',rho>=0.85-1e-9&&k===1&&ret>=0.9]]);}
+  missions('compress',[['Chọn k nhỏ nhất giữ trên 90%',k===nk],['Quan sát bẫy: khi chồng lấp ít (ρ ≤ 0.2), giảm xuống k ≤ 2 thì thông tin còn không đến một nửa',rho<=0.2+1e-9&&k<=2&&ret<0.5],['Thay đổi điều kiện: khi độ chồng lấp lớn (ρ ≥ 0.85), kiểm tra xem chỉ với k = 1 có còn giữ được hơn 90% hay không',rho>=0.85-1e-9&&k===1&&ret>=0.9]]);}
 
 function setup(){
   $('#shop_env').innerHTML=ML.slider('sh_a','Sở thích khách: hành động',0,10,1,5)+ML.slider('sh_r','Sở thích khách: lãng mạn',0,10,1,1)+ML.slider('sh_c','Sở thích khách: hài',0,10,1,3)+'<div class="ctrl"><button class="bt" type="button" id="sh_dbl" aria-pressed="false">Sở thích ×2</button></div>';

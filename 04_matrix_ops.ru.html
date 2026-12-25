@@ -43,7 +43,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <title>Глава 04. Операции с матрицами — умножение, транспонирование, обратная матрица | Справочник — математические основы для ИИ</title>
 <meta name="description" content="Глава 04 справочника. Сложение и вычитание матриц, матричное умножение (строка × столбец), транспонирование, обратная матрица, единичная и нулевая матрицы — с пояснениями вычислителя Абакус-бота. Лаборатория матричного умножения показывает, откуда берётся каждое число результата.">
 <meta property="og:type" content="article"><meta property="og:title" content="Глава 04. Операции с матрицами — умножение, транспонирование, обратная матрица | Справочник — математические основы для ИИ"><meta property="og:description" content="Глава 04 справочника. Сложение и вычитание матриц, матричное умножение (строка × столбец), транспонирование, обратная матрица, единичная и нулевая матрицы — с пояснениями вычислителя Абакус-бота. Лаборатория матричного умножения показывает, откуда берётся каждое число результата.">
-<meta property="og:image" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/img/og/ch04.png"><meta property="og:url" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/04_matrix_ops.html"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/img/og/ch04.png"><meta property="og:url" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/04_matrix_ops.ru.html"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -409,6 +409,7 @@ pre.out{background:#0f1720;color:#d8e6f0}
 <!-- /lab-kg:head -->
 
 
+
 <link rel="alternate" hreflang="ko" href="04_matrix_ops.html"><link rel="alternate" hreflang="en" href="04_matrix_ops.en.html"><link rel="alternate" hreflang="zh-CN" href="04_matrix_ops.zh.html"><link rel="alternate" hreflang="ja" href="04_matrix_ops.ja.html"><link rel="alternate" hreflang="uz" href="04_matrix_ops.uz.html"><link rel="alternate" hreflang="ru" href="04_matrix_ops.ru.html"><link rel="alternate" hreflang="vi" href="04_matrix_ops.vi.html"><link rel="alternate" hreflang="x-default" href="04_matrix_ops.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
@@ -545,13 +546,13 @@ C[11] = 1x7 + 2x9 + 3x11 = 58
 C[12] = 1x8 + 2x10 + 3x12 = 64
 C[21] = 4x7 + 5x9 + 6x11 = 139
 C[22] = 4x8 + 5x10 + 6x12 = 154
-B @ A size: (3, 3) / A @ B size: (2, 2)
+Размер B @ A: (3, 3) / A @ B: (2, 2)
 B @ A =
  [[ 39  54  69]
  [ 49  68  87]
  [ 59  82 105]]
-A @ A error: matmul: Input operand 1 has a mismatch in its core dimension ...
--&gt; The number of columns of the first matrix (3) and the number of rows of the second matrix (2) differ, so they cannot be multiplied.
+Ошибка A @ A: matmul: Input operand 1 has a mismatch in its core dimension ...
+-> Число столбцов первой матрицы (3) и число строк второй (2) не совпадают, поэтому перемножить нельзя.
 A + P =
  [[ 4  3  3]
  [ 5  7 10]]
@@ -563,17 +564,17 @@ A.T =
  [2 5]
  [3 6]]  shape (3, 2)
 det = 3 
-Formula inverse =
+Обратная по формуле =
  [[ 0.6667 -0.3333]
  [-0.3333  0.6667]]
-Same as np.linalg.inv? True
+Совпадает с np.linalg.inv? True
 M @ M_inv =
  [[1. 0.]
- [0. 1.]] -&gt; identity matrix? True
+ [0. 1.]] -> единичная матрица? True
 det(S) = 0.0
-No inverse: Singular matrix -&gt; the second row is 2 times the first row
+Обратной нет: Singular matrix -> вторая строка в 2 раза больше первой
 X (5, 3) @ W (3, 2) = (5, 2)
-Identity product: A @ I3 == A ? True</pre><p class="muted" style="font-size:13px">Окно с графиком появляется прямо в экране Colab. В коде со случайными экспериментами seed зафиксирован, поэтому выходят одинаковые числа.</p></details></div>
+Умножение на единичную: A @ I3 == A ? True</pre><p class="muted" style="font-size:13px">Окно с графиком появляется прямо в экране Colab. В коде со случайными экспериментами seed зафиксирован, поэтому выходят одинаковые числа.</p></details></div>
 <div class="labbox"><div class="labh"><span class="lno">③</span> Задание на сравнение — код ИИ и код лаборатории рядом</div><ol><li>Посмотрите, что произойдёт, если в коде ИИ вместо A @ B написать A * B (поэлементное умножение).</li><li>Объясните, почему для проверки обратной матрицы нужно использовать np.allclose вместо == (из-за погрешности десятичных дробей), на основе результатов кода AI.</li><li>Сравните в двух кодах, совпадает ли shape X @ W с (5, 2).</li></ol></div>
 </div></section>
 <section class="sec" id="sum" aria-labelledby="h-sum"><div class="wrap">

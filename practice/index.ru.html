@@ -38,7 +38,7 @@ function mount(){if(document.getElementById('i18nSel'))return;
   b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher --><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Последняя глава · Практикум — Справочник математики</title><meta name="description" content="Последняя глава справочника. Четыре участка — рекомендации магазина (косинусное сходство), кабинет проверок (Байес), пульт обучения (градиентный спуск) и комната сжатия данных (PCA) — здесь ведутся по пультам, таблицам результатов и заданиям, так что вы повторяете материал на практике.">
-<meta property="og:type" content="article"><meta property="og:title" content="Последняя глава · Практикум — Справочник математики"><meta property="og:description" content="Последняя глава справочника. Четыре участка — рекомендации магазина (косинусное сходство), кабинет проверок (Байес), пульт обучения (градиентный спуск) и комната сжатия данных (PCA) — здесь ведутся по пультам, таблицам результатов и заданиям, так что вы повторяете материал на практике."><meta property="og:image" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/img/og/practice.png"><meta property="og:url" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/practice/"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="article"><meta property="og:title" content="Последняя глава · Практикум — Справочник математики"><meta property="og:description" content="Последняя глава справочника. Четыре участка — рекомендации магазина (косинусное сходство), кабинет проверок (Байес), пульт обучения (градиентный спуск) и комната сжатия данных (PCA) — здесь ведутся по пультам, таблицам результатов и заданиям, так что вы повторяете материал на практике."><meta property="og:image" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/img/og/practice.png"><meta property="og:url" content="https://adminmrobo.github.io/math_basic_for_ai_dictionary/practice/index.ru.html"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -412,6 +412,7 @@ pre.out{background:#0f1720;color:#d8e6f0}
 <meta name="citation_author" content="Ahn Sangsun">
 <meta name="dcterms.isPartOf" content="Каталог математики — математическая основа искусственного интеллекта">
 <!-- /lab-kg:head -->
+
 
 
 <link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans",system-ui,sans-serif}</style>
@@ -1038,7 +1039,7 @@ function compress(){var s=S.compress,rho=ML.sv('cp_r'),k=ML.sv('cp_k');ML.setv('
     ['asst','asst_report','Отчёт: корреляция ρ = '+f2(rho,2)+', собственное значение PC1 '+f2(l[0],2)+', k = '+k+'тогда '+f2(ret*100,1)+'%: сохраняем.'],
     ['fly','fly_magnify',rho<0.3?'Если признаки почти не перекрываются, у PC1 мало что может сделать. Такие данные трудно сжать.':'При сильном перекрытии информация сосредоточивается в немногих главных компонентах.'],
     ['robo','robo_calc','При k = 1 экономим 83% места! Всегда берите 1!']]);
-  missions('compress',[['Выберите наименьшее k, которое сохраняет не меньше 90%',k===nk],['Заметить ловушку: при слабом перекрытии (ρ ≤ 0.2) при k ≤ 2 сохраняется меньше половины информации — проверьте',rho<=0.2+1e-9&&k<=2&&ret<0.5],['조건 바꾸기: 겹침이 클 때(ρ ≥ 0.85) k = 1만으로도 90% 이상 남는지 확인',rho>=0.85-1e-9&&k===1&&ret>=0.9]]);}
+  missions('compress',[['Выберите наименьшее k, которое сохраняет не меньше 90%',k===nk],['Заметить ловушку: при слабом перекрытии (ρ ≤ 0.2) при k ≤ 2 сохраняется меньше половины информации — проверьте',rho<=0.2+1e-9&&k<=2&&ret<0.5],['Проверка: при сильном перекрытии (ρ ≥ 0,85) проверьте, сохраняется ли при k = 1 больше 90% информации',rho>=0.85-1e-9&&k===1&&ret>=0.9]]);}
 
 function setup(){
   $('#shop_env').innerHTML=ML.slider('sh_a','Вкус покупателя: боевик',0,10,1,5)+ML.slider('sh_r','Вкус покупателя: мелодрама',0,10,1,1)+ML.slider('sh_c','Вкус покупателя: комедия',0,10,1,3)+'<div class="ctrl"><button class="bt" type="button" id="sh_dbl" aria-pressed="false">вкус ×2</button></div>';
