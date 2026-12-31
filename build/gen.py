@@ -245,7 +245,7 @@ def chapter(C):
 <div class="panel" id="w-{key}" data-w="{L["widget"]}"></div>
 <div class="say" data-who="doc"><img class="who" data-mood="doc_judge" alt="" aria-hidden="true"><div><b class="name">박사의 정리</b><p>{L["doc"]}</p></div></div>
 <div class="lim"><b>이 실험의 한계</b> {L["limit"]}</div>
-{toons[1]}
+{C.get('extra', '')}{toons[1]}
 {ai_box(C["ai"])}
 <h3 id="quiz">확인 퀴즈</h3>
 <div class="quiz" data-quiz="q"></div>

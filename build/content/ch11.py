@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """11장 미적분 기초 — 원자료 MATH-11 Calculus Basics (안내: 조교 주판봇)"""
 CH = dict(
+extra='<!-- mvt:box --><div class="mvt-box" style="border:1px solid #c9d8e3;border-left:4px solid #2f6f8f;background:#fff;border-radius:8px;padding:10px 14px;margin:14px 0;font-size:15px"><b>평균과 똑같은 순간이 있을까?</b> x²은 1에서 3까지 가는 동안 1에서 9로, 평균 4씩 늘어납니다. 도함수가 2x이니 x = 2에서 순간 기울기도 정확히 4예요. 끊기거나 뾰족한 곳이 없는 곡선이라면 이런 자리가 구간 안에 적어도 하나 있습니다. 이것을 <b>평균값 정리</b>라고 합니다. <a href="https://adminmrobo.github.io/adminmrobo-lhopital_lab/mean_value_theorem.html">평균값 정리 자세히 보기 →</a></div><!-- /mvt:box -->\n',
 slug='calculus', title='미적분 기초 — 극한·미분·적분', en='Calculus Basics',
 desc='수리 도감 11장. 미적분의 뜻, 극한, 도함수(접선의 기울기), 자주 쓰는 도함수 표, 미분 법칙(곱·몫·연쇄), 부정적분과 정적분, ML 응용을 주판봇이 할선이 접선이 되는 실험실로 안내합니다.',
 cover_alt="칠판에 (x²)' = 2x, lim h→0, ∫₀¹ x dx = ½이 적혀 있고 주판봇이 주판을 든다. 모아와 X3가 양옆에 있고 포물선 소품. 16비트 픽셀아트.",
