@@ -299,11 +299,11 @@ The source material is the lab's math notebook infographics (MATH-01 to 15). The
 
 AIに使われる数学を**15章、125項目**で引いて学べる図鑑です。研究所の数学ノートのインフォグラフィック**MATH-01 ~ MATH-15**すべてを下敷きに、章ごとに研究所のメンバー（博士・ハル・ショウジョウバエ・マーケットのボット・シア・モア・X1・X2・X3）が交代で案内します。構成と難易度は姉妹編の[座標はじめの一歩](https://adminmrobo.github.io/hello_space_lab/index.html)を手本に、高校1年の数学から始められるように書きました。
 
-- Website: https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.ja.html
+- サイト：https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.ja.html
 - 文 · 安相善（(株)M-Robo 代表） · [著者紹介](https://adminmrobo.github.io/who_am_i/who_am_i.html)
 - 基本の内容をまず物語で見るなら：[AIのための数学 — 数で表し、ひと息に解く](https://adminmrobo.github.io/math_for_ai_lab/)（目次でアシスタントのハルがおすすめ）
 
-## Sprache
+## 言語
 
 このシリーズは韓国語の原本と外国語版6つで読めます。
 
@@ -313,15 +313,15 @@ AIに使われる数学を**15章、125項目**で引いて学べる図鑑です
 - 言語版のファイルは `名前.言語コード.html` の形です。
 
 <!-- i18n:langtable -->
-| Sprache | Dateiname | Direkt ansehen |
+| 言語 | ファイル名 | 今すぐ見る |
 |---|---|---|
-| 한국어 | `index.html` | [Direkt ansehen](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.html) |
-| English | `index.en.html` | [Direkt ansehen](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.en.html) |
-| 中文 | `index.zh.html` | [Direkt ansehen](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.zh.html) |
-| 日本語 | `index.ja.html` | [Direkt ansehen](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.ja.html) |
-| Oʻzbekcha | `index.uz.html` | [Direkt ansehen](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.uz.html) |
-| Русский | `index.ru.html` | [Direkt ansehen](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.ru.html) |
-| Tiếng Việt | `index.vi.html` | [Direkt ansehen](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.vi.html) |
+| 한국어 | `index.html` | [今すぐ見る](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.html) |
+| English | `index.en.html` | [今すぐ見る](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.en.html) |
+| 中文 | `index.zh.html` | [今すぐ見る](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.zh.html) |
+| 日本語 | `index.ja.html` | [今すぐ見る](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.ja.html) |
+| Oʻzbekcha | `index.uz.html` | [今すぐ見る](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.uz.html) |
+| Русский | `index.ru.html` | [今すぐ見る](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.ru.html) |
+| Tiếng Việt | `index.vi.html` | [今すぐ見る](https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.vi.html) |
 <!-- /i18n:langtable -->
 
 ## 各章に入っているもの
@@ -333,25 +333,25 @@ AIに使われる数学を**15章、125項目**で引いて学べる図鑑です
 6. **Colab実習室** — ① 生成AI実習プロンプト（コピー） ② 実際の実装コード（Colabで開く、.py/.ipynb） ③ 実行結果 ④ 比較課題
 7. まとめ · 用語カード · 原資料と違う書き方をした箇所 · 限界 · 知識索引(#kg)・オントロジー用ファイル(#export)
 
-## Fünfzehn Kapitel
-| Quelle | ファイル | Führung | Titel | Einträge | Lächelnde Bilder | Colab |
+## 15の章
+| 元資料 | ファイル | 案内 | タイトル | 項目 | 笑っている絵 | Colab |
 |---|---|---|---|---|---|---|
-| MATH-01 | `01_math_basics.html` | Dr. | 数学の基礎 — 変数・式・関数 | 8 | 変数のクローゼット、定数の頑固さ / 壊れた自販機は関数ではない | `colab/ch01_math_basics.ipynb` |
-| MATH-02 | `02_linear_algebra.html` | Haru | 線形代数の基礎 — スカラー・ベクトル・行列 | 9 | 転置された X2 / 単位行列は鏡 | `colab/ch02_linear_algebra.ipynb` |
-| MATH-03 | `03_vector_ops.html` | Fruchtfliege | ベクトルの演算 — 足し算・内積・長さ・角度 | 8 | 角度90°の冷戦 / 長さ自慢大会 | `colab/ch03_vector_ops.ipynb` |
-| MATH-04 | `04_matrix_ops.html` | Abacus | 行列の演算 — 掛け算・転置・逆行列 | 8 | AB ≠ BA騒動 / 行列式0の呪い | `colab/ch04_matrix_ops.ipynb` |
-| MATH-05 | `05_linear_systems.html` | Sia | 連立一次方程式 — Ax = bと線形回帰 | 7 | 平行線の片思い / 双子の方程式 | `colab/ch05_linear_systems.ipynb` |
+| MATH-01 | `01_math_basics.html` | 博士 | 数学の基礎 — 変数・式・関数 | 8 | 変数のクローゼット、定数の頑固さ / 壊れた自販機は関数ではない | `colab/ch01_math_basics.ipynb` |
+| MATH-02 | `02_linear_algebra.html` | 助手ハル | 線形代数の基礎 — スカラー・ベクトル・行列 | 9 | 転置された X2 / 単位行列は鏡 | `colab/ch02_linear_algebra.ipynb` |
+| MATH-03 | `03_vector_ops.html` | 助手ショウジョウバエ | ベクトルの演算 — 足し算・内積・長さ・角度 | 8 | 角度90°の冷戦 / 長さ自慢大会 | `colab/ch03_vector_ops.ipynb` |
+| MATH-04 | `04_matrix_ops.html` | 助手アバボット | 行列の演算 — 掛け算・転置・逆行列 | 8 | AB ≠ BA騒動 / 行列式0の呪い | `colab/ch04_matrix_ops.ipynb` |
+| MATH-05 | `05_linear_systems.html` | シア | 連立一次方程式 — Ax = bと線形回帰 | 7 | 平行線の片思い / 双子の方程式 | `colab/ch05_linear_systems.ipynb` |
 | MATH-06 | `06_probability.html` | X1 | 確率の基礎 — 事象・足し算・掛け算 | 8 | 3回連続で奇数の事象 / 2回数えた2の目 | `colab/ch06_probability.ipynb` |
-| MATH-07 | `07_bayes.html` | Moa | 条件付き確率とベイズ — 新しい情報で信じ方を直す | 8 | 99%の検査の裏切り / 証拠を食べて育つ信念 | `colab/ch07_bayes.ipynb` |
+| MATH-07 | `07_bayes.html` | モア | 条件付き確率とベイズ — 新しい情報で信じ方を直す | 8 | 99%の検査の裏切り / 証拠を食べて育つ信念 | `colab/ch07_bayes.ipynb` |
 | MATH-08 | `08_statistics.html` | X2 | 統計の基礎 — 平均・分散・四分位 | 8 | 平均を引っ張った100点 / 平均は同じでもクラスの雰囲気は正反対 | `colab/ch08_statistics.ipynb` |
 | MATH-09 | `09_distributions.html` | X3 | 確率分布 — 二項・ポアソン・正規 | 9 | コールセンターのポアソン予言 / 釣鐘型の行列 | `colab/ch09_distributions.ipynb` |
-| MATH-10 | `10_correlation.html` | Sia | 相関と共分散 — いっしょに動く度合い | 8 | アイスクリームとサメ / r = 0の落とし穴 | `colab/ch10_correlation.ipynb` |
-| MATH-11 | `11_calculus.html` | Abacus | 微積分の基礎 — 極限・微分・積分 | 9 | hを小さくするダイエット / 連鎖律の列車 | `colab/ch11_calculus.ipynb` |
-| MATH-12 | `12_gradient.html` | Haru | 偏微分と勾配 — 複数の方向の傾き | 8 | 霧の中の下山作戦 / yは一瞬凍る！ | `colab/ch12_gradient.ipynb` |
-| MATH-13 | `13_optimization.html` | Fruchtfliege | 最適化 — 勾配降下と学習率 | 8 | 学習率1.1のジェットコースター / α = 0.0001のカタツムリ | `colab/ch13_optimization.ipynb` |
-| MATH-14 | `14_eigen_pca.html` | Dr. | 固有値・固有ベクトルとPCA — データの主軸を見つける | 8 | 頑固な矢印 / 平たくなった点の雲 | `colab/ch14_eigen_pca.ipynb` |
+| MATH-10 | `10_correlation.html` | シア | 相関と共分散 — いっしょに動く度合い | 8 | アイスクリームとサメ / r = 0の落とし穴 | `colab/ch10_correlation.ipynb` |
+| MATH-11 | `11_calculus.html` | 助手アバボット | 微積分の基礎 — 極限・微分・積分 | 9 | hを小さくするダイエット / 連鎖律の列車 | `colab/ch11_calculus.ipynb` |
+| MATH-12 | `12_gradient.html` | 助手ハル | 偏微分と勾配 — 複数の方向の傾き | 8 | 霧の中の下山作戦 / yは一瞬凍る！ | `colab/ch12_gradient.ipynb` |
+| MATH-13 | `13_optimization.html` | 助手ショウジョウバエ | 最適化 — 勾配降下と学習率 | 8 | 学習率1.1のジェットコースター / α = 0.0001のカタツムリ | `colab/ch13_optimization.ipynb` |
+| MATH-14 | `14_eigen_pca.html` | 博士 | 固有値・固有ベクトルとPCA — データの主軸を見つける | 8 | 頑固な矢印 / 平たくなった点の雲 | `colab/ch14_eigen_pca.ipynb` |
 | MATH-15 | `15_quick_revision.html` | X3 | 総まとめ — 公式図鑑と実践例題 | 11 | Xトリオの公式綱引き / ReLUの門番 | `colab/ch15_quick_revision.ipynb` |
-| — | `index.html` | Haru (Wegweiser) | 目次 · 図鑑検索 · まず見るところ | 125 | — | — |
+| — | `index.html` | ハル（道案内） | 目次 · 図鑑検索 · まず見るところ | 125 | — | — |
 | — | `practice/index.html` | Sechs | 最終章 · 実践練習場（`#shop` `#clinic` `#train` `#compress`、ミッション12個） | — | — | — |
 
 ## フォルダ
