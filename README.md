@@ -203,7 +203,7 @@ The source material is the lab's math notebook infographics (MATH-01 to 15). The
 这是一本可以按词查阅的图鉴，收录了人工智能用到的数学，共**十五章、125 个条目**。以研究所数学笔记信息图 **MATH-01 ~ MATH-15** 全部为基础，每章由研究所成员（博士·Haru·果蝇·算盘宝·西娅·茉雅·X1·X2·X3）轮流讲解。结构与难度以姊妹篇 [坐标入门](https://adminmrobo.github.io/hello_space_lab/index.html) 为范本，写成高中一年级数学即可开始的样子。
 
 - 网站：https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.zh.html
-- 文 · Ahn Sangsun（(株)M-Robo 代表）· [作者介绍](https://adminmrobo.github.io/who_am_i/who_am_i.html)
+- 文 · 安相善（(株)M-Robo 代表）· [作者介绍](https://adminmrobo.github.io/who_am_i/who_am_i.html)
 - 想先用故事了解基础内容：[人工智能的数学 — 用数字装下，一次求解](https://adminmrobo.github.io/math_for_ai_lab/)（在目录中由助理 Haru 推荐）
 
 ## 语言
@@ -289,7 +289,7 @@ The source material is the lab's math notebook infographics (MATH-01 to 15). The
 检查：`python3 code/check_numbers.py && python3 code/check_missions.py && python3 code/check_browser.py && python3 code/check_links.py && sh code/check_words.sh`
 
 ## 版权
-原始资料为研究所数学笔记信息图（MATH-01~15）。角色名称、设定和插图未经版权所有者 Ahn Sangsun 的许可不得使用。数字示例仅供说明，不作为医疗、经营或投资判断的依据。
+原始资料为研究所数学笔记信息图（MATH-01~15）。角色名称、设定和插图未经版权所有者安尚善的许可不得使用。数字示例仅供说明，不作为医疗、经营或投资判断的依据。
 
 ---
 
@@ -300,7 +300,7 @@ The source material is the lab's math notebook infographics (MATH-01 to 15). The
 AIに使われる数学を**15章、125項目**で引いて学べる図鑑です。研究所の数学ノートのインフォグラフィック**MATH-01 ~ MATH-15**すべてを下敷きに、章ごとに研究所のメンバー（博士・ハル・ショウジョウバエ・マーケットのボット・シア・モア・X1・X2・X3）が交代で案内します。構成と難易度は姉妹編の[座標はじめの一歩](https://adminmrobo.github.io/hello_space_lab/index.html)を手本に、高校1年の数学から始められるように書きました。
 
 - サイト：https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.ja.html
-- 文 · Ahn Sangsun（(株)M-Robo 代表） · [著者紹介](https://adminmrobo.github.io/who_am_i/who_am_i.html)
+- 文 · 安相善（(株)M-Robo 代表） · [著者紹介](https://adminmrobo.github.io/who_am_i/who_am_i.html)
 - 基本の内容をまず物語で見るなら：[AIのための数学 — 数で表し、ひと息に解く](https://adminmrobo.github.io/math_for_ai_lab/)（目次でアシスタントのハルがおすすめ）
 
 ## 言語
@@ -386,7 +386,7 @@ AIに使われる数学を**15章、125項目**で引いて学べる図鑑です
 検査: `python3 code/check_numbers.py && python3 code/check_missions.py && python3 code/check_browser.py && python3 code/check_links.py && sh code/check_words.sh`
 
 ## 著作権
-原資料は研究所の数学ノートのインフォグラフィック（MATH-01〜15）です。キャラクターの名前・設定・絵は著作権者の Ahn Sangsun の許可なく使用できません。数値例は説明用であり、医療・経営・投資の判断の根拠ではありません。
+原資料は研究所の数学ノートのインフォグラフィック（MATH-01〜15）です。キャラクターの名前・設定・絵は著作権者のアン・サンソン（Ahn Sangsun）の許可なく使用できません。数値例は説明用であり、医療・経営・投資の判断の根拠ではありません。
 
 ---
 
@@ -494,7 +494,7 @@ Manba ma'lumotlari — tadqiqot laboratoriyasining matematik eslatma infografika
 Справочник математики, которая используется в ИИ: **пятнадцать глав, 125 статей**. Основан на **MATH-01 ~ MATH-15** — всех инфографиках математического конспекта лаборатории. В каждой главе сотрудники (Доктор, Хару, Дрозофила, АбаБот, Сия, Моа, X1, X2, X3) ведут по очереди. Структура и уровень сложности взяты с сестринской серии [«Координаты: первый шаг»](https://adminmrobo.github.io/hello_space_lab/index.html), написано так, чтобы можно было начать с курса алгебры 9 класса.
 
 - Сайт: https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.ru.html
-- Текст · Ahn Sangsun (генеральный директор M-Robo) · [об авторе](https://adminmrobo.github.io/who_am_i/who_am_i.html)
+- Текст · Ан Сангсун (генеральный директор M-Robo) · [об авторе](https://adminmrobo.github.io/who_am_i/who_am_i.html)
 - Чтобы сначала увидеть базу в виде истории: [Математика для ИИ — сохраняем числа и решаем за один раз](https://adminmrobo.github.io/math_for_ai_lab/) (в содержании рекомендует ассистент Хару)
 
 ## Язык
@@ -591,7 +591,7 @@ Manba ma'lumotlari — tadqiqot laboratoriyasining matematik eslatma infografika
 Đây là từ điển để tra cứu **mười lăm chương, 125 mục** toán học dùng trong trí tuệ nhân tạo. Dựa trên toàn bộ infographic sổ tay toán của phòng nghiên cứu **MATH-01 ~ MATH-15**, mỗi chương được các thành viên phòng nghiên cứu (tiến sĩ·Haru·Ruồi giấm·AbaBot·Sia·Moa·X1·X2·X3) thay nhau hướng dẫn. Cấu trúc và độ khó lấy [Bước đi đầu tiên với tọa độ](https://adminmrobo.github.io/hello_space_lab/index.html) làm mẫu, được viết để bắt đầu từ toán lớp 10.
 
 - Trang: https://adminmrobo.github.io/math_basic_for_ai_dictionary/index.vi.html
-- Văn bản · Ahn Sangsun (Giám đốc điều hành M-Robo) · [Giới thiệu tác giả](https://adminmrobo.github.io/who_am_i/who_am_i.html)
+- Văn bản · An Sangsun (Giám đốc điều hành M-Robo) · [Giới thiệu tác giả](https://adminmrobo.github.io/who_am_i/who_am_i.html)
 - Nếu muốn xem nội dung nền tảng dưới dạng câu chuyện trước: [Toán cho trí tuệ nhân tạo — gói dữ liệu, giải một lần](https://adminmrobo.github.io/math_for_ai_lab/) (trợ lý Haru đã giới thiệu trong mục lục)
 
 ## Ngôn ngữ
